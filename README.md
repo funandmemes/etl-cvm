@@ -16,8 +16,7 @@ Este projeto realiza o download, processamento e análise de dados públicos de 
     
     bash
     
-    `git clone https://github.com/funandmemes/etl-cvm.git`
-    `cd  <NOME_DO_REPOSITORIO>`
+    `git clone https://github.com/funandmemes/etl-cvm.git ; cd etl-cvm`
     
 2.  Instale as dependências:
     
